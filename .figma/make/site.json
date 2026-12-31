@@ -1,0 +1,10 @@
+{
+  "description": "A responsive, animated replica of the reference video’s branded website, giving visitors a faithful desktop and mobile experience with accessible reduced-motion support.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
